@@ -44,3 +44,10 @@ Le périmètre d'analyse vise les ventes de 2023-2024 effectuées pour le rayon 
 
 ## Power BI et principaux enseignements
 
+## Comparaison Python / SQL
+
+Il y a 1 679 lignes dans le CSV, 1 011 dans BigQuery avec les mêmes filtres.
+la preuve : les deux commandes ci-dessous :
+La commande 4710 (03/01/23) correspond à la cliente 3853 sur le CSV mais correspond à la cliente 3698 sur BiqQuery (09/02/26).
+La commande 19425 (29/12/22) correspond à la cliente 15644 sur le CSV mais correspond à la cliente 15451 sur BiqQuery (21/09/26).
+Je compare la méthode et les tendances, pas les montants exacts.
