@@ -7,7 +7,7 @@ Dans le cadre d'un projet de fin de formation Data Analyst Datagong, j'analyse l
 J'effectue cette analyse selon 3 étapes :
 - Analyse exploratoire Python
 - Vérification des KPI en SQL sur BigQuery
-- Restitution d'un tableau de bord sur Power Bi
+- Restitution d'un tableau de bord sur Power BI
 
 ## Objectif
 
@@ -29,12 +29,18 @@ Le périmètre d'analyse vise les ventes de 2023-2024 effectuées pour le rayon 
   - orders.order_id = order_items.order_id
   - products.id = order_items.product_id
 
-## Installation et exexution
+## Installation et execution
 
-Le notebook s'exécute dans VS Code avec Python.
-Il utilise pandas et matplotlib, à installer avec pip install pandas matplotlib.
+- Le notebook s'exécute dans VS Code avec Python. 
+- Il utilise pandas et matplotlib, à installer avec `pip install pandas matplotlib`.
+- Le notebook lit directement le fichier `data/thelook_fr_women_2023_2024.csv` du dépôt via le lien GitHub.
+- Pour lancer : Ouvrir `notebooks/01_EDA_python.ipynb`, puis exécuter toutes les cellules dans l'ordre.
 
+## Reproduire les résultats
 
-• Cheminement pour reproduire les résultats (ordre d’exécution des notebooks, requêtes SQL,
-génération du CSV).
-• Décisions de design Power BI et principaux enseignements.
+1. Exécuter le notebook `notebooks/01_EDA_python.ipynb`
+2. Exécuter les requêtes SQL du dossier `sql/` 
+3. Ouvrir le tableau de bord du dossier `powerbi/`
+
+## Power BI et principaux enseignements
+
