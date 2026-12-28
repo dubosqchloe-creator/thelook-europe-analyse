@@ -46,10 +46,18 @@ Le périmètre d'analyse vise les ventes de 2023-2024 effectuées pour le rayon 
 
 ## Comparaison Python / SQL
 
-Il y a 1 679 lignes dans le CSV, 1 011 dans BigQuery avec les mêmes filtres.
-La preuve : les deux commandes ci-dessous :
-- La commande 4710 (03/01/23) correspond à la cliente 3853 sur le CSV mais correspond à la cliente 3698 sur BiqQuery (09/02/26).
-- La commande 19425 (29/12/22) correspond à la cliente 15644 sur le CSV mais correspond à la cliente 15451 sur BiqQuery (21/09/26).
-- Date d'exécution : 28/12/2026.
+Avant de comparer les montants, j'ai vérifié si j'avais le même nombre de lignes des deux côtés, avec les mêmes filtres (France, Women, articles créés en 2023 et 2024).
+
+- CSV (Python) = 1 679 lignes
+- BigQuery (SQL), le 28/12/2026 = 1 011 lignes
+
+Pour comprendre cet écart, j'ai cherché deux commandes du CSV dans BigQuery :
+
+| Commande | Dans le CSV | Dans BigQuery |
+| 4710 | cliente 3853, 03/01/2023 | cliente 3698, 09/02/2026 |
+| 19425 | cliente 15644, 29/12/2022 | cliente 15451, 21/09/2026 |
+
+Les mêmes numéros correspondent à d'autres clientes et à d'autres dates. Les données de BigQuery ont donc changé depuis la création du CSV.
+
+Les montants Python et SQL ne peuvent donc pas être identiques. Je compare surtout la méthode de calcul et les tendances entre 2023 et 2024.
   
-Je compare la méthode et les tendances, pas les montants exacts.
