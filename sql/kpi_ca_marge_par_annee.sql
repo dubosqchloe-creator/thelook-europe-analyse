@@ -1,3 +1,5 @@
+# Ca et marge par année
+
 SELECT  EXTRACT(YEAR FROM oi.created_at) as annee,
 ROUND(SUM(sale_price),2) as ca,ROUND(SUM(sale_price - cost),2) AS marge
 FROM `bigquery-public-data.thelook_ecommerce.order_items` as oi
