@@ -57,6 +57,9 @@ Pour comprendre cet écart, j'ai cherché deux commandes du CSV dans BigQuery :
 | 4710 | cliente 3853, 03/01/2023 | cliente 3698, 09/02/2026 |
 | 19425 | cliente 15644, 29/12/2022 | cliente 15451, 21/09/2026 |
 
+
+1 002 lignes, le 30/12/2026.
+
 Les mêmes numéros correspondent à d'autres clientes et à d'autres dates. Les données de BigQuery ont donc changé depuis la création du CSV.
 
 Les montants Python et SQL ne peuvent donc pas être identiques. Je compare surtout la méthode de calcul et les tendances entre 2023 et 2024.
