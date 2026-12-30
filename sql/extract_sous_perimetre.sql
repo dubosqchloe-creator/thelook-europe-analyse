@@ -1,5 +1,5 @@
-# Cette requête sert rassembler les 4 tables de la base BigQuery dans un périmètre défini par les 3 filtres utilisés à savoir le pays, le rayon et les années 2023 et 2024.
-# Sans jointures, il manquerait les donnéess de l'acheteur et du produit.
+# Cette requête sert à rassembler les 4 tables de la base BigQuery dans un périmètre défini par les 3 filtres utilisés à savoir le pays, le rayon et les années 2023 et 2024.
+# Sans jointures, il manquerait les données de l'acheteur et du produit.
 
 SELECT
   o.order_id AS order_id,
